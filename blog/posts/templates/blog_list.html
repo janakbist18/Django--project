@@ -1,0 +1,17 @@
+{% extends "base-layout.html" %}
+
+{% block title %}
+Blogs
+{% endblock %}
+
+{% block content %}
+<div class = "container my-10">
+    <h1 class="text-4xl font-bold text-slate-800 mb-6 "> blog lists</h1>
+
+    <!-- blog lists -->
+      <div class="grid grid-cols-3 gap-4">
+        {% include 'partials/post_list.html' with posts=posts %}
+      </div>
+</div>
+
+{% endblock %}
